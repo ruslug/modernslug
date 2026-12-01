@@ -6,7 +6,7 @@ function Home() {
       <h1>RU SLUG</h1>
 
       <h2>Next Meeting:</h2>
-      <p>TB</p>
+      <p>November 23, 2026: Movie Night: WarGames</p>
 
       <h2>About RU SLUG</h2>
       <p>
