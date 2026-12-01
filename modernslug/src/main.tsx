@@ -1,5 +1,5 @@
 import ReactDOM from "react-dom/client";
-import { BrowserRouter, Routes, Route } from "react-router";
+import { HashRouter, Routes, Route } from "react-router";
 
 import "./index.css";
 import Home from "./Pages/Home.tsx";
@@ -7,9 +7,10 @@ import Meetings from "./Pages/Meetings.tsx";
 import Links from "./Pages/Links.tsx";
 import Members from "./Pages/Members.tsx";
 import Navbar from "./Components/Navbar.tsx";
+import Topics from "./Pages/Topics.tsx";
+import Members from "./Pages/Members.tsx";
 
 const root = document.getElementById("root");
-
 
 /*
 To add more pages, import the page component and add a new Route in the Routes component. For example, to add a Meetings page:
@@ -28,8 +29,7 @@ Then add the new Route in the Routes component like this:
 */
 
 ReactDOM.createRoot(root!).render(
-  <BrowserRouter>
-
+  <HashRouter>
     {/* Navbar component */}
     <Navbar />
 
@@ -38,7 +38,8 @@ ReactDOM.createRoot(root!).render(
       <Route path="/" element={<Home />} />
       <Route path="/meetings" element={<Meetings />} />
       <Route path="/links" element={<Links />} />
+      <Route path="/topics" element={<Topics />} />
       <Route path="/members" element={<Members />} />
     </Routes>
-  </BrowserRouter>,
+  </HashRouter>,
 );
