@@ -20,6 +20,7 @@ export const EBOARD: Member[] = [
   {
     id: "kush-patel",
     name: "Kush Patel",
+    info: { Major: "Computer Science, Information Technology and Informatics", Year: "senior" },
     role: "president",
   },
   {
@@ -56,13 +57,19 @@ export const STAFF: Member[] = [
       { label: "GitHub", url: "https://github.com/anandabhirama" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/anandabhirama/" },
     ],
-    role: "webdev",
+    role: "webdev-lead",
   },
   {
     id: "srijan-roy-choudhury",
     name: "Srijan Roy Choudhury",
     info: { Major: "Computer Science", Year: "senior" },
     role: "webdev",
+  },
+  {
+    id: "rafan-khan",
+    name: "Rafan Khan",
+    info: { Major: "Computer Science, Information Technology and Informatics", Year: "freshman" },
+    role: "marketing-lead",
   },
 ];
 

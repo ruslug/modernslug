@@ -8,7 +8,10 @@ export type RoleKey =
   | "vice-president"
   | "treasurer"
   | "secretary"
+  | "webdev-lead"
   | "webdev"
+  | "marketing-lead"
+  | "marketing"
   | "member";
 
 /** Icons drawn by RoleIcon.tsx. */

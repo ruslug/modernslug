@@ -45,6 +45,27 @@ export const ROLES: Record<RoleKey, RoleConfig> = {
     tag: "blue",
     band: "#003891",
   },
+  "webdev-lead": {
+    label: "Web Development Lead",
+    rank: 5,
+    icon: "globe",
+    tag: "blue",
+    band: "#003891",
+  },
+  marketing: {
+    label: "Marketing",
+    rank: 5,
+    icon: "globe",
+    tag: "blue",
+    band: "#003891",
+  },
+  "marketing-lead": {
+    label: "Marketing Lead",
+    rank: 5,
+    icon: "globe",
+    tag: "blue",
+    band: "#003891",
+  },
   member: {
     label: "Member",
     rank: 9,
