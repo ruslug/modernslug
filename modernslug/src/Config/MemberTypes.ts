@@ -8,9 +8,7 @@ export type RoleKey =
   | "vice-president"
   | "treasurer"
   | "secretary"
-  | "webdev-lead"
   | "webdev"
-  | "marketing-lead"
   | "marketing"
   | "member";
 

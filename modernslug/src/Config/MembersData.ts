@@ -46,7 +46,18 @@ export const EBOARD: Member[] = [
   },
 ];
 
-export const STAFF: Member[] = [
+export const MARKETING: Member[] = [
+  {
+    id: "rafan-khan",
+    name: "Rafan Khan",
+    info: { Major: "Computer Science, Information Technology and Informatics", Year: "freshman" },
+    role: "marketing",
+    title: "Lead",
+  },
+];
+
+/** Sections on the Members page, in the order they appear. */
+export const WEB_DEV: Member[] = [
   {
     id: "anandabhirama-tirumalapanchangam",
     name: "Anandabhirama Charyulu Tirumalapanchangam",
@@ -57,24 +68,20 @@ export const STAFF: Member[] = [
       { label: "GitHub", url: "https://github.com/anandabhirama" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/anandabhirama/" },
     ],
-    role: "webdev-lead",
+    role: "webdev",
+    title: "Lead",
   },
   {
     id: "srijan-roy-choudhury",
     name: "Srijan Roy Choudhury",
     info: { Major: "Computer Science", Year: "senior" },
     role: "webdev",
+    title: "Co-Lead"
   },
-  {
-    id: "rafan-khan",
-    name: "Rafan Khan",
-    info: { Major: "Computer Science, Information Technology and Informatics", Year: "freshman" },
-    role: "marketing-lead",
-  },
-];
+]
 
-/** Sections on the Members page, in the order they appear. */
 export const MEMBER_SECTIONS: { title: string; members: Member[] }[] = [
   { title: "E-Board", members: EBOARD },
-  { title: "Staff", members: STAFF },
+  { title: "webdev", members: WEB_DEV },
+  { title: "marketing", members: MARKETING}
 ];
